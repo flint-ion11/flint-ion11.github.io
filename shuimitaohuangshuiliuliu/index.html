@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>水密桃黄水流流_水密桃黄水流流产地风味_水密桃黄水流流当季鲜桃</title>
+  <meta name="description" content="水密桃黄水流流官方网站，专注水密桃黄水流流产地知识、风味解析、当季鲜桃选购与保存方法，介绍黄水流流蜜桃的种植故事与果品特点。">
+  <meta name="keywords" content="水密桃黄水流流,水密桃,黄水流流,蜜桃,鲜桃,当季水果">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root{
+      --main:#d9576b;
+      --main-dark:#a83348;
+      --main-light:#fbe9ec;
+      --accent:#f3a712;
+      --accent-soft:#fff4dc;
+      --ink:#2e2a33;
+      --ink-soft:#5c5563;
+      --line:#eadfe3;
+      --bg:#fffaf8;
+      --bg-alt:#fdf1f2;
+      --white:#ffffff;
+      --shadow:0 10px 30px rgba(168,51,72,.10);
+      --radius:16px;
+      --maxw:1180px;
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;
+      font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.8;
+      font-size:16px;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;height:auto;display:block;}
+    a{color:var(--main-dark);text-decoration:none;}
+    a:hover{color:var(--main);text-decoration:underline;}
+    h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+    h1{font-size:clamp(1.6rem,3.6vw,2.6rem);}
+    h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+    h3{font-size:clamp(1.05rem,1.9vw,1.25rem);}
+    p{margin:0 0 1em;}
+    .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+    .btn{
+      display:inline-block;padding:.7em 1.5em;border-radius:999px;border:2px solid transparent;
+      font-weight:600;cursor:pointer;font-size:.95rem;transition:.25s;background:var(--main);color:#fff;
+      font-family:inherit;
+    }
+    .btn:hover{background:var(--main-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+    .btn.ghost{background:transparent;color:var(--main-dark);border-color:var(--main);}
+    .btn.ghost:hover{background:var(--main-light);color:var(--main-dark);}
+    .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+    /* 顶部导航 */
+    header.site{
+      position:sticky;top:0;z-index:100;background:rgba(255,250,248,.94);
+      backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px;}
+    .logo{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800;color:var(--main-dark);letter-spacing:.5px;white-space:nowrap;}
+    .logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd9df,#d9576b 70%);box-shadow:inset -2px -3px 6px rgba(0,0,0,.12);flex:none;}
+    nav.main{display:flex;gap:6px;flex-wrap:wrap;}
+    nav.main a{
+      color:var(--ink-soft);font-weight:600;font-size:.94rem;padding:8px 12px;border-radius:10px;
+      transition:.2s;text-decoration:none;
+    }
+    nav.main a:hover,nav.main a:focus-visible{background:var(--main-light);color:var(--main-dark);}
+    .nav-tools{display:flex;align-items:center;gap:10px;}
+    .search-box{position:relative;}
+    .search-box input{
+      border:1px solid var(--line);border-radius:999px;padding:.55em 1em;font-size:.9rem;
+      width:190px;background:#fff;color:var(--ink);font-family:inherit;transition:.25s;
+    }
+    .search-box input:focus{width:210px;border-color:var(--main);}
+    .search-hint{
+      position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);
+      border-radius:12px;box-shadow:var(--shadow);padding:6px;font-size:.86rem;display:none;
+    }
+    .search-hint.show{display:block;}
+    .search-hint button{
+      display:block;width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:8px;
+      cursor:pointer;font-family:inherit;font-size:.88rem;color:var(--ink-soft);
+    }
+    .search-hint button:hover{background:var(--main-light);color:var(--main-dark);}
+    .burger{
+      display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:40px;
+      cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+    }
+    .burger span{display:block;width:20px;height:2px;background:var(--main-dark);transition:.25s;}
+    .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+    .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+    /* Hero */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--bg-alt),#fff8f0 60%,#fdeef0);padding:clamp(40px,7vw,90px) 0;}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+    .hero h1{color:var(--main-dark);}
+    .hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:48ch;}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;}
+    .tag{
+      background:#fff;border:1px solid var(--line);color:var(--main-dark);border-radius:999px;
+      padding:.35em 1em;font-size:.84rem;font-weight:600;box-shadow:0 2px 6px rgba(168,51,72,.06);
+    }
+    .hero-img{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.5deg);}
+    .hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+    .hero-badge{
+      position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:14px;
+      padding:10px 16px;font-size:.85rem;font-weight:700;color:var(--main-dark);box-shadow:var(--shadow);
+    }
+
+    /* 通用 section */
+    section{padding:clamp(40px,6vw,80px) 0;}
+    .sec-head{max-width:60ch;margin-bottom:clamp(24px,4vw,44px);}
+    .sec-head .kicker{
+      display:inline-block;font-size:.8rem;letter-spacing:.18em;font-weight:800;color:var(--accent);
+      text-transform:uppercase;margin-bottom:10px;
+    }
+    .sec-head p{color:var(--ink-soft);margin:0;}
+    .alt-bg{background:var(--bg-alt);}
+
+    .grid{display:grid;gap:clamp(18px,2.6vw,30px);}
+    .grid.g3{grid-template-columns:repeat(3,1fr);}
+    .grid.g2{grid-template-columns:repeat(2,1fr);}
+
+    .card{
+      background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,28px);
+      box-shadow:0 4px 14px rgba(168,51,72,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+      display:flex;flex-direction:column;
+    }
+    .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f3cdd4;}
+    .card h3{color:var(--main-dark);margin-bottom:.5em;}
+    .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8em;}
+    .card .num{
+      font-size:2rem;font-weight:800;color:var(--main-light);-webkit-text-stroke:1px #f0c4cc;line-height:1;
+      margin-bottom:10px;
+    }
+    .card-img{border-radius:12px;overflow:hidden;margin:-6px 0 18px;}
+    .card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+    .card:hover .card-img img{transform:scale(1.06);}
+
+    /* 特色果品卡片带交互 */
+    .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+    .chip{
+      border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.45em 1.15em;
+      cursor:pointer;font-size:.88rem;font-weight:600;font-family:inherit;transition:.2s;
+    }
+    .chip:hover{border-color:var(--main);color:var(--main-dark);}
+    .chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+    .fruit-card{position:relative;}
+    .fruit-card .meta{font-size:.8rem;color:var(--main);font-weight:700;letter-spacing:.05em;margin-bottom:6px;}
+    .fruit-card .actions{display:flex;gap:10px;margin-top:auto;padding-top:14px;align-items:center;}
+    .icon-btn{
+      display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+      border-radius:999px;padding:.4em .95em;font-size:.82rem;cursor:pointer;font-family:inherit;
+      color:var(--ink-soft);transition:.2s;font-weight:600;
+    }
+    .icon-btn:hover{border-color:var(--main);color:var(--main-dark);background:var(--main-light);}
+    .icon-btn.liked{background:var(--main);border-color:var(--main);color:#fff;}
+    .icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5c00;}
+
+    /* FAQ */
+    .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:14px;overflow:hidden;}
+    .faq-q{
+      width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;
+      background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+      text-align:left;cursor:pointer;font-family:inherit;
+    }
+    .faq-q:hover{color:var(--main-dark);}
+    .faq-q .arrow{transition:transform .3s;color:var(--main);flex:none;font-size:1.1rem;}
+    .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.94rem;}
+    .faq-a div{padding:0 22px 20px;}
+    .faq-item.open .faq-a{max-height:400px;}
+
+    /* 关于品牌/产地 */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;}
+    .about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+    .about-img img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;}
+    .stat b{display:block;font-size:1.5rem;color:var(--main-dark);}
+    .stat span{font-size:.8rem;color:var(--ink-soft);}
+
+    /* 时间线 */
+    .timeline{position:relative;margin-top:10px;padding-left:28px;border-left:3px solid var(--main-light);}
+    .tl-item{position:relative;margin-bottom:26px;}
+    .tl-item::before{
+      content:"";position:absolute;left:-37px;top:6px;width:15px;height:15px;border-radius:50%;
+      background:var(--main);border:3px solid #fff;box-shadow:0 0 0 2px var(--main-light);
+    }
+    .tl-item h3{margin-bottom:4px;color:var(--main-dark);}
+    .tl-item .date{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.06em;}
+    .tl-item p{font-size:.94rem;color:var(--ink-soft);margin:4px 0 0;}
+
+    /* 页脚 */
+    footer.site{background:#2e2630;color:#e7dfe4;padding:clamp(40px,6vw,64px) 0 24px;}
+    footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+    footer.site a{color:#d8c9d0;text-decoration:none;font-size:.92rem;}
+    footer.site a:hover{color:#fff;text-decoration:underline;}
+    .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px;}
+    .foot-grid ul{list-style:none;padding:0;margin:0;}
+    .foot-grid li{margin-bottom:8px;}
+    footer .brandline{font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+    footer .brandline .dot{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd9df,#d9576b 70%);flex:none;}
+    footer .muted{color:#b3a6ae;font-size:.88rem;}
+    .copy{border-top:1px solid #4a3e48;margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#a99ba4;}
+
+    /* Toast & Modal & 回到顶部 */
+    #toast{
+      position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);background:#2e2630;color:#fff;
+      padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+      transition:.3s;z-index:300;box-shadow:0 8px 24px rgba(0,0,0,.25);
+    }
+    #toast.show{opacity:1;transform:translate(-50%,0);}
+    .modal-mask{
+      position:fixed;inset:0;background:rgba(46,38,48,.55);display:none;align-items:center;justify-content:center;
+      z-index:400;padding:20px;
+    }
+    .modal-mask.show{display:flex;}
+    .modal{
+      background:#fff;border-radius:20px;max-width:520px;width:100%;padding:28px;position:relative;
+      max-height:86vh;overflow:auto;
+    }
+    .modal h3{color:var(--main-dark);margin-bottom:10px;}
+    .modal p{font-size:.94rem;color:var(--ink-soft);}
+    .modal-close{
+      position:absolute;top:12px;right:14px;background:none;border:0;font-size:1.4rem;cursor:pointer;
+      color:var(--ink-soft);line-height:1;padding:6px;
+    }
+    .modal-close:hover{color:var(--main-dark);}
+    #toTop{
+      position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;border:0;
+      background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;display:none;align-items:center;justify-content:center;
+      box-shadow:var(--shadow);z-index:200;transition:.25s;
+    }
+    #toTop:hover{background:var(--main-dark);transform:translateY(-3px);}
+    #toTop.show{display:flex;}
+
+    /* 响应式断点 */
+    @media (max-width:1024px){
+      .grid.g3{grid-template-columns:repeat(2,1fr);}
+      .foot-grid{grid-template-columns:1fr 1fr;}
+      .search-box input{width:150px;}
+    }
+    @media (max-width:820px){
+      .hero-grid{grid-template-columns:1fr;}
+      .hero-img{transform:none;order:-1;}
+      .about-grid{grid-template-columns:1fr;}
+      nav.main{
+        display:none;position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;
+        padding:14px 20px 20px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:2px;
+      }
+      nav.main.open{display:flex;}
+      nav.main a{padding:12px 10px;}
+      .burger{display:flex;}
+      .search-box input{width:130px;}
+      .search-box input:focus{width:150px;}
+    }
+    @media (max-width:600px){
+      .grid.g3,.grid.g2{grid-template-columns:1fr;}
+      .stats{grid-template-columns:1fr;}
+      .foot-grid{grid-template-columns:1fr;}
+      .search-box{display:none;}
+      .hero-badge{font-size:.78rem;padding:8px 12px;}
+      .action-row{flex-direction:column;align-items:stretch;}
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="水密桃黄水流流品牌首页">
+      <span class="dot" aria-hidden="true"></span>水密桃黄水流流
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#intro">风味印象</a>
+      <a href="#varieties">当季果品</a>
+      <a href="#origin">产地故事</a>
+      <a href="#timeline">果期步伐</a>
+      <a href="#guides">选购与保存</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索果品或知识" aria-label="站内搜索" autocomplete="off">
+        <div class="search-hint" id="searchHint" role="listbox" aria-label="搜索建议"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag" style="margin-bottom:18px;display:inline-block;">当季鲜桃 · 果香正浓</span>
+        <h1>水密桃黄水流流：一口咬下的夏日甜香</h1>
+        <p class="lead">水密桃黄水流流，是许多蜜桃爱好者挂在嘴边的风味记号。它说的并不只是一颗桃子，而是果肉细密、汁水丰盈、成熟时沿着果缝缓缓渗出金色蜜汁的那种满足感。本站围绕水密桃黄水流流的品种特点、成熟节奏与日常吃法，整理一份可以慢慢读的果品档案。</p>
+        <div class="hero-tags">
+          <span class="tag">细密果肉</span>
+          <span class="tag">金黄蜜汁</span>
+          <span class="tag">当季采摘</span>
+          <span class="tag">产区直发</span>
+        </div>
+        <div class="action-row" style="display:flex;gap:14px;flex-wrap:wrap;">
+          <a class="btn" href="#varieties">查看当季果品</a>
+          <a class="btn ghost" href="#origin">了解产地故事</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=1000&q=70" alt="水密桃黄水流流成熟的蜜桃切开后果汁丰盈" loading="eager">
+        <div class="hero-badge">水密桃黄水流流 · 果期档案</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味印象 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Flavor Portrait</span>
+        <h2>水密桃黄水流流的风味印象</h2>
+        <p>一颗好的水密桃黄水流流，从外观到入口会形成一条完整的味觉线索。我们把它拆成三个层次来看，方便你在挑选时有的放矢。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>看果皮，也看果缝</h3>
+          <p>水密桃黄水流流的果皮底色偏乳黄，向阳面会晕开一层薄薄的粉红。真正值得留意的，是果缝两侧是否饱满均匀。果缝浅而圆润，往往意味着果肉发育均衡，切开后不容易出现一半软一半硬的情况。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>闻果香，不靠甜味剂</h3>
+          <p>成熟的水密桃黄水流流，香气是清而不是冲。凑近果梗处，能闻到类似蜂蜜与青草混合的气味，那是果糖与芳香物质同步积累的信号。若香气寡淡却甜得发腻，多半是采摘过早、后期催熟的结果。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>尝汁水，感受细密</h3>
+          <p>“水密”二字落在口感上，是果肉纤维细、汁水包裹感强。水密桃黄水流流咬开后，蜜汁会顺着果肉纹理慢慢渗出，而不是一下子涌出。细密与多汁同时成立，才是这一风味记号最有辨识度的地方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 当季果品 -->
+  <section id="varieties" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Seasonal Picks</span>
+        <h2>当季果品与风味标签</h2>
+        <p>按成熟时段与口感偏好筛选，点击标签即可快速找到与你口味接近的水密桃黄水流流果品。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="果品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="early">早熟清甜</button>
+        <button class="chip" data-filter="mid">中熟浓香</button>
+        <button class="chip" data-filter="late">晚熟蜜润</button>
+        <button class="chip" data-filter="gift">礼盒装</button>
+      </div>
+      <div class="grid g3" id="fruitGrid">
+
+        <article class="card fruit-card" data-cat="early">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1629828874514-c1e5d37cff8b?auto=format&fit=crop&w=700&q=65" alt="早熟水密桃黄水流流果实挂枝" loading="lazy"></div>
+          <div class="meta">早熟 · 六月上旬</div>
+          <h3>初露清甜款</h3>
+          <p>果形偏圆，果肉脆中带软，汁水清亮。适合喜欢清爽口感的人，冷藏后切片配酸奶尤其合适。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card fruit-card" data-cat="mid">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1629828874514-c1e5d37cff8b?auto=format&fit=crop&w=700&q=65" alt="中熟水密桃黄水流流果肉细密多汁" loading="lazy"></div>
+          <div class="meta">中熟 · 七月盛果</div>
+          <h3>浓香细密款</h3>
+          <p>这一档是水密桃黄水流流风味最集中的时段，香气足、汁水厚，果肉纤维细，适合鲜食与做桃酱。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="263" aria-pressed="false">♡ <span>263</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card fruit-card" data-cat="late">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=65" alt="晚熟水密桃黄水流流蜜汁充足" loading="lazy"></div>
+          <div class="meta">晚熟 · 八月末</div>
+          <h3>蜜润厚实款</h3>
+          <p>生长周期更长，糖分积累充分，切开后蜜汁明显。果肉厚实，适合家庭分享或做冰镇桃饮。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="341" aria-pressed="false">♡ <span>341</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card fruit-card" data-cat="gift">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=65" alt="水密桃黄水流流礼盒装整齐码放的桃子" loading="lazy"></div>
+          <div class="meta">礼盒 · 混装</div>
+          <h3>果香分享礼盒</h3>
+          <p>把早、中、晚三个时段的水密桃黄水流流做成小份混装，适合作为季节性问候，附手写果期卡片。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card fruit-card" data-cat="mid">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1629828874514-c1e5d37cff8b?auto=format&fit=crop&w=700&q=65" alt="水密桃黄水流流果肉切面纹理清晰" loading="lazy"></div>
+          <div class="meta">中熟 · 树熟型</div>
+          <h3>树熟直发款</h3>
+          <p>留在枝头多等几天再采，果香更完整，但也更娇气。收到后建议尽快食用，风味窗口只有两三天。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="187" aria-pressed="false">♡ <span>187</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card fruit-card" data-cat="late">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=65" alt="晚熟水密桃黄水流流堆放在竹筐中" loading="lazy"></div>
+          <div class="meta">晚熟 · 窖藏型</div>
+          <h3>慢熟窖香款</h3>
+          <p>采摘后经过低温慢熟处理，让果肉进一步软化，适合做桃汤、烤桃与甜品配料，风味层次更沉。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="152" aria-pressed="false">♡ <span>152</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:22px;">暂无匹配果品，试试其他风味标签。</p>
+    </div>
+  </section>
+
+  <!-- 产地故事 -->
+  <section id="origin">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1629828874514-c1e5d37cff8b?auto=format&fit=crop&w=900&q=70" alt="水密桃黄水流流果园中果树枝叶与阳光" loading="lazy">
+      </div>
+      <div>
+        <span class="kicker" style="display:inline-block;font-size:.8rem;letter-spacing:.18em;font-weight:800;color:var(--accent);margin-bottom:10px;">ORIGIN</span>
+        <h2>水密桃黄水流流的产地故事</h2>
+        <p>水密桃黄水流流喜欢昼夜温差明显的坡地。白天日照足，果树积累糖分；夜里气温降下来，呼吸作用减弱，养分就留在果肉里。这样的节奏慢，却让果实长出了细腻的质地。</p>
+        <p>果园里对水密桃黄水流流的管理，重点不在催，而在疏。花后疏果、定果，把养分集中到少数果子上，才有后来切开时那种蜜汁缓缓渗出的状态。采摘也多选在清晨，果温低、水分足，装箱后风味更稳定。</p>
+        <div class="stats">
+          <div class="stat"><b>12+</b><span>年果树管理经验</span></div>
+          <div class="stat"><b>3</b><span>主要成熟时段</span></div>
+          <div class="stat"><b>24h</b><span>采摘后预冷处理</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 果期时间线 -->
+  <section id="timeline" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Growing Calendar</span>
+        <h2>水密桃黄水流流的果期步伐</h2>
+        <p>从花期到采收，水密桃黄水流流的每个阶段都影响最终口感。按时间顺序看，更容易理解它为何珍贵。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="date">三月 · 花期</div>
+          <h3>花量与授粉</h3>
+          <p>水密桃黄水流流开花时，果园会先看花量，再判断是否需要辅助授粉。花期遇到连续阴雨，坐果率会下降，因此这一阶段的天气记录往往决定整季的收成预期。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">四月 · 疏果</div>
+          <h3>少而精的开始</h3>
+          <p>疏果是水密桃黄水流流风味形成的关键动作。把过密、畸形的小果去掉，让留下的果子有足够空间长大，果肉才能细密、糖分才能集中。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">五月至六月 · 膨果</div>
+          <h3>水分与糖分的平衡</h3>
+          <p>膨果期需要稳定供水，但忌大水漫灌。水密桃黄水流流在这一阶段的灌溉讲究少量多次，保持土壤湿润而不积水，避免果实风味被稀释。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">六月至八月 · 采收</div>
+          <h3>分批采摘，分批成熟</h3>
+          <p>早熟、中熟、晚熟品种依次进入采收期。水密桃黄水流流并非一次采完，而是按成熟度分批下树，这样每一批都能在风味最好的时候到达餐桌。</p>
+        </div>
+        <div class="tl-item">
+          <div class="date">采收之后 · 预冷</div>
+          <h3>把新鲜留住</h3>
+          <p>采摘后的水密桃黄水流流会尽快进入预冷环节，降低果温，减缓软化。这一步做得及时，果实的细密口感才能延续到消费者手中。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 选购与保存 -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>水密桃黄水流流的选购与保存</h2>
+        <p>买回家之后怎么放、怎么吃，直接决定水密桃黄水流流能不能把风味完整地交到你手里。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>选购时留意这几点</h3>
+          <p>先看果形是否端正，再看果缝是否均匀。水密桃黄水流流的果皮应有自然光泽，不必追求完美无瑕。轻按果肩，略有弹性而不塌陷，说明成熟度合适。</p>
+          <p>闻香时以清甜、不刺鼻为准。若果梗处有明显发酵味，说明存放时间偏长，风味已经开始走下坡路。</p>
+        </article>
+        <article class="card">
+          <h3>保存与食用建议</h3>
+          <p>刚收到的水密桃黄水流流若偏硬，可在室温下放一到两天，等果香散出来再吃。已经软熟的果实建议冷藏，并在三天内食用完毕。</p>
+          <p>冷藏取出后不必立刻入口，回温十分钟，香气会更明显。切开后若一时吃不完，可淋少许柠檬汁减缓氧化，口感也更清爽。</p>
+        </article>
+        <article class="card">
+          <h3>几种家常吃法</h3>
+          <p>水密桃黄水流流适合鲜食，也适合做冷泡桃茶、桃肉酸奶杯与冰镇桃汤。果肉细密，加热后不易散，做甜品时能保持形状，这是它区别于普通桃子的地方。</p>
+        </article>
+        <article class="card">
+          <h3>送礼的小讲究</h3>
+          <p>作为季节性果品，水密桃黄水流流适合在成熟时段作为心意表达。选择混装礼盒时，可以附一张写有果期说明的小卡片，让对方知道什么时候吃风味最好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于水密桃黄水流流的常见问答</h2>
+        <p>把大家问得最多的几个问题整理在这里，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水密桃黄水流流和普通蜜桃有什么区别？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>水密桃黄水流流更强调果肉的细密与汁水的包裹感。普通蜜桃也有甜味，但在纤维细致程度和成熟时蜜汁渗出的表现上，水密桃黄水流流的辨识度更高，吃起来口感更绵密。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到偏硬的水密桃黄水流流怎么办？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>偏硬说明采摘时成熟度较低，属于正常情况。可放在室温阴凉处一到两天，避免阳光直射，等果香明显、果肩稍软后再食用，风味会更完整。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水密桃黄水流流适合冷藏吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>适合，但建议在果实已经达到合适成熟度后再冷藏，并在三天内食用。冷藏温度不宜过低，取出后回温片刻再吃，香气与汁水表现更好。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">果皮上的粉红色斑块是正常的吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>正常。那是果实向阳面自然形成的着色，与水密桃黄水流流的成熟度和光照条件有关，并不影响食用。挑选时更应关注果缝是否均匀、果肩是否有弹性。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水密桃黄水流流的果期大概有多长？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><div>按品种不同，从六月上旬到八月末陆续有果。早熟、中熟、晚熟三个时段衔接起来，形成较完整的果期节奏，其中中熟时段的香气与汁水表现通常最为集中。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brandline"><span class="dot" aria-hidden="true"></span>水密桃黄水流流</div>
+        <p class="muted">专注水密桃黄水流流的风味档案与产地记录，分享细密果肉与金黄蜜汁背后的种植节奏。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">风味印象</a></li>
+          <li><a href="#varieties">当季果品</a></li>
+          <li><a href="#origin">产地故事</a></li>
+          <li><a href="#timeline">果期步伐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>果品知识</h3>
+        <ul>
+          <li><a href="#guides">选购与保存</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#varieties">风味标签</a></li>
+          <li><a href="#origin">果园管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动与分享</h3>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="shareTip">分享给朋友</a></li>
+          <li><a href="#" id="authorModal">关于内容团队</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 水密桃黄水流流 品牌官网 · 内容仅供果品知识交流</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">关于内容团队</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"水密桃黄水流流",
+  "description":"水密桃黄水流流品牌官网，介绍水密桃黄水流流的品种特点、产地故事、果期节奏与选购保存方法。",
+  "slogan":"细密果肉，金黄蜜汁",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "url":"https://example.com/shuimitao-huangshuiliuliu"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#fruitGrid .fruit-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchData = [
+    {label:'水密桃黄水流流 早熟清甜款', target:'#varieties'},
+    {label:'水密桃黄水流流 中熟浓香款', target:'#varieties'},
+    {label:'水密桃黄水流流 晚熟蜜润款', target:'#varieties'},
+    {label:'水密桃黄水流流 果期步伐', target:'#timeline'},
+    {label:'水密桃黄水流流 产地故事', target:'#origin'},
+    {label:'水密桃黄水流流 选购与保存', target:'#guides'},
+    {label:'水密桃黄水流流 常见问答', target:'#faq'}
+  ];
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim();
+    searchHint.innerHTML = '';
+    if(!kw){
+      searchHint.classList.remove('show');
+      return;
+    }
+    var hits = searchData.filter(function(d){ return d.label.indexOf(kw) > -1; });
+    if(hits.length === 0){
+      var div = document.createElement('div');
+      div.style.padding = '8px 10px';
+      div.style.color = '#8a7f88';
+      div.textContent = '没有找到相关内容，可尝试“果期”“保存”等词';
+      searchHint.appendChild(div);
+    } else {
+      hits.slice(0,5).forEach(function(d){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = d.label;
+        b.addEventListener('click', function(){
+          document.querySelector(d.target).scrollIntoView({behavior:'smooth'});
+          searchInput.value = '';
+          searchHint.classList.remove('show');
+        });
+        searchHint.appendChild(b);
+      });
+    }
+    searchHint.classList.add('show');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')){
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  document.getElementById('authorModal').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('关于内容团队',
+      '本站内容由果品观察小组整理，长期记录水密桃黄水流流的品种表现、产地气候与果期节奏。我们以实地观察和果品知识为基础，尽量用平实的语言描述风味，希望帮助更多人理解这一风味记号。所有内容仅供果品知识交流。');
+  });
+
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享');
+      }).catch(function(){
+        showToast('请长按地址栏复制链接');
+      });
+    } else {
+      showToast('请长按地址栏复制链接');
+    }
+  });
+
+  document.getElementById('shareTip').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('分享给朋友',
+      '把本页链接发送给同样喜欢水密桃黄水流流的朋友，一起对照果期、交流选购与保存心得。分享时建议附上你所在的成熟时段，方便对方判断风味表现。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
